@@ -76,4 +76,4 @@ Passwords stored as bcrypt hashes; login limited to 8 tries per 15 minutes; sess
 Staff should use strong unique passwords. Sessions are kept in memory, so staff must log in again after a server restart.
 
 ## Not included yet
-Image resizing, uploaded (non-YouTube/Vimeo) video files, password reset by email (use create-admin to set a new password), and a visual drag-and-drop page editor.
+Image resizing, uploaded (non-YouTube/Vimeo) video files, password reset by email (use create-admin to set a new password), and a visual drag-and-drop page editor. ny
