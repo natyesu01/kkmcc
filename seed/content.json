@@ -1,0 +1,101 @@
+{
+  "masses": [
+    {
+      "day": "Saturday vigil",
+      "time": "5:00 PM",
+      "place": "Main Sanctuary",
+      "home": true
+    },
+    {
+      "day": "Sunday Solemn Liturgy",
+      "time": "6:30 AM and 9:00 AM",
+      "place": "Main Sanctuary",
+      "home": true
+    },
+    {
+      "day": "Daily Holy Mass",
+      "time": "6:15 AM",
+      "place": "St. Gabriel Chapel",
+      "home": true
+    },
+    {
+      "day": "Reconciliation",
+      "time": "Saturday 3:00 PM, or by appointment",
+      "place": "Confessionals",
+      "home": true
+    },
+    {
+      "day": "Eucharistic Adoration",
+      "time": "Thursday 5:30 to 7:00 PM",
+      "place": "Blessed Sacrament Chapel",
+      "home": false
+    },
+    {
+      "day": "Rosary",
+      "time": "Saturday 8:30 to 9:15 AM",
+      "place": "Sanctuary",
+      "home": false
+    },
+    {
+      "day": "Youth Mass",
+      "time": "Sunday 4:00 PM",
+      "place": "Youth Center",
+      "home": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Lux Building fundraising update",
+      "tag": "Fundraising",
+      "body": "Our building fund has reached 65% of its $150,000 goal. Thank you to every family who has given. Gifts of any size help complete the classrooms, the clinic and the hall.",
+      "meta": "See the Donate page for how to give"
+    },
+    {
+      "title": "Catechism registration is open",
+      "tag": "Formation",
+      "body": "Registration for First Communion and Confirmation classes is open. Please bring a copy of the baptismal certificate to the parish office.",
+      "meta": "Parish office, Monday to Friday"
+    },
+    {
+      "title": "Parish Council meeting",
+      "tag": "Parish life",
+      "body": "The Parish Council meets on the first Sunday of the month after the 9:00 AM Mass. All parishioners are welcome to attend and share suggestions.",
+      "meta": ""
+    },
+    {
+      "title": "Choir welcomes new voices",
+      "tag": "Music",
+      "body": "Learn Ge’ez chant and sacred music with our parish choir. No experience is needed.",
+      "meta": "Speak to the choir leader after Mass"
+    }
+  ],
+  "events": [
+    {
+      "title": "Annual Feast of the Covenant of Mercy",
+      "tag": "Liturgy and feast",
+      "body": "A patronal feast celebrated with solemn liturgy and a community banquet.",
+      "meta": "Feb 16, 9:00 AM"
+    },
+    {
+      "title": "Family Day",
+      "tag": "Community",
+      "body": "A joyful gathering for games, shared meals and building community bonds.",
+      "meta": "Mar 10, 12:00 PM"
+    },
+    {
+      "title": "Thanksgiving outreach",
+      "tag": "Service",
+      "body": "A day of gratitude and outreach to support local families in need.",
+      "meta": "Nov 23, 10:00 AM"
+    },
+    {
+      "title": "Youth retreat on Mount Entoto",
+      "tag": "Youth",
+      "body": "A weekend of prayer, Bible study and fellowship for young parishioners.",
+      "meta": "Date to be announced"
+    }
+  ],
+  "text": [],
+  "images": {},
+  "videos": []
+}

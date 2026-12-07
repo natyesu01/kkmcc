@@ -1,0 +1,23 @@
+:root { --bg:#f6f4ec; --surf:#fffefa; --ink:#262a20; --mut:#5c6150; --green:#24472f; --gold:#8a5a16; --line:#d6d8c6; --red:#9a2b22; }
+@media (prefers-color-scheme: dark) { :root { --bg:#13170f; --surf:#1b2016; --ink:#ece9dc; --mut:#a3a891; --green:#b4d4a4; --gold:#dcb25e; --line:#323a27; --red:#e58a80; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif; }
+header { background: var(--surf); border-bottom: 1px solid var(--line); padding: .7rem 1rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+header strong { color: var(--green); font-size: 1.1rem; margin-right: auto; }
+main { max-width: 960px; margin: auto; padding: 1rem; }
+nav.tabs { display: flex; gap: .4rem; flex-wrap: wrap; margin-bottom: 1rem; }
+button, .btn { background: var(--gold); color: var(--surf); border: 0; border-radius: 3px; padding: .5rem .9rem; font: 600 .9rem inherit; cursor: pointer; }
+button.tab { background: var(--surf); color: var(--ink); border: 1px solid var(--line); }
+button.tab.on { background: var(--green); color: var(--surf); }
+button.danger { background: none; color: var(--red); border: 1px solid var(--red); }
+button.ghost { background: none; color: var(--ink); border: 1px solid var(--line); }
+.row { background: var(--surf); border: 1px solid var(--line); border-radius: 4px; padding: .8rem; margin-bottom: .7rem; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: end; }
+label { display: block; font-size: .8rem; font-weight: 600; color: var(--mut); }
+input, select, textarea { width: 100%; padding: .5rem; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; border-radius: 3px; }
+input[type=checkbox] { width: auto; margin-right: .4rem; }
+.note { color: var(--mut); font-size: .9rem; }
+.msg { background: var(--surf); border-left: 4px solid var(--gold); padding: .6rem .9rem; margin-bottom: 1rem; }
+.login { max-width: 360px; margin: 12vh auto; background: var(--surf); padding: 1.5rem; border: 1px solid var(--line); border-radius: 4px; }
+.thumb { width: 90px; height: 64px; object-fit: cover; border-radius: 3px; background: var(--line); }
+.bar { position: sticky; bottom: 0; background: var(--bg); padding: .7rem 0; display: flex; gap: .6rem; flex-wrap: wrap; }
+.cm { background: var(--surf); border: 1px solid var(--line); padding: .7rem; margin-bottom: .6rem; border-radius: 4px; }
